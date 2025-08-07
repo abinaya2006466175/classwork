@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text analyzer</title>
+
+</head>
+<body>
+    <h2>Mini text Analyzer</h2>
+    <textarea id="paragraphInput" placeholder="enter a paragraph" rows="6" cols="60"></textarea><br>
+    <button onclick="analyzeText()">Analyze</button>
+    <pre id="output"></pre>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function analyzeText(){
+  const text=document.getElementById("paragraph input").value;
+  const totalChars=text.length;
+  //const words=text.match(/\b\w+\b/g)||[];
+  const words=totalChars.split("").length;
+  const nospace=totalChars-(words-1)
+  const totalwords=words.length
+  const sentence=text.match
+  console.log(text.match(/[.!?]/g))
+  const uniqueWords=[...new Set(input.split(""))].length
+  console.log(uniquewords) 
+  const freq={}
+  text.split(" ").map((words) => {
+    freq[words]=(freq[words]||0)+1
+  })  
+  for(let x in freq){
+    console.log(x+":"+freq[x])
+  }
+}
